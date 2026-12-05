@@ -7,8 +7,8 @@
     "timeZone": "UTC",
     "description": "Daily, around 10:27 AM Asia/Dhaka (04:27 UTC)"
   },
-  "lastAttemptAt": "2026-12-04T05:26:31.889Z",
-  "lastSuccessfulCheckAt": "2026-12-04T05:27:27.439Z",
+  "lastAttemptAt": "2026-12-05T13:34:26.973Z",
+  "lastSuccessfulCheckAt": "2026-12-05T13:35:05.033Z",
   "lastChangedAt": "2026-12-03T04:05:36.494Z",
   "collections": [
     "spherex_dr1",
@@ -33,7 +33,7 @@
       "hash": "10622ed9cd9c08625b974c25337c93d06eec1da831de845cef0c2ca6e44f0fa6",
       "count": 363,
       "productCount": 363,
-      "checkedAt": "2026-12-04T05:26:48.420Z",
+      "checkedAt": "2026-12-05T13:34:38.974Z",
       "changes": {
         "added": 0,
         "revised": 0,
@@ -50,7 +50,7 @@
       "hash": "5d337b1c27bc7930180180af86aee48a1d9b4860928c2efe5f82da9006e4c06f",
       "count": 507,
       "productCount": 507,
-      "checkedAt": "2026-12-04T05:26:53.606Z",
+      "checkedAt": "2026-12-05T13:34:44.005Z",
       "changes": {
         "added": 0,
         "revised": 0,
@@ -67,7 +67,7 @@
       "hash": "43c535b79a8fa262a1f0be1e81e02eb419eb199af9f60d3c997c4ee459997194",
       "count": 258,
       "productCount": 258,
-      "checkedAt": "2026-12-04T05:27:01.702Z",
+      "checkedAt": "2026-12-05T13:34:49.018Z",
       "changes": {
         "added": 0,
         "revised": 0,
@@ -84,7 +84,7 @@
       "hash": "2ad977eaebb81aa59282e9ba210db340fcfb580046f81fb1940f20035ea51cbb",
       "count": 335,
       "productCount": 335,
-      "checkedAt": "2026-12-04T05:27:16.458Z",
+      "checkedAt": "2026-12-05T13:34:52.780Z",
       "changes": {
         "added": 0,
         "revised": 0,
@@ -101,7 +101,7 @@
       "hash": "abc613036fb3e6095ee6baf037b95deda835634482883ea060420bb49a0f584d",
       "count": 2583,
       "productCount": 2583,
-      "checkedAt": "2026-12-04T05:27:27.439Z",
+      "checkedAt": "2026-12-05T13:35:05.033Z",
       "changes": {
         "added": 0,
         "revised": 0,

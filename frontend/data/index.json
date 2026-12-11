@@ -7,8 +7,8 @@
     "timeZone": "UTC",
     "description": "Daily, around 10:27 AM Asia/Dhaka (04:27 UTC)"
   },
-  "lastAttemptAt": "2026-12-10T19:58:41.211Z",
-  "lastSuccessfulCheckAt": "2026-12-10T20:00:02.244Z",
+  "lastAttemptAt": "2026-12-11T21:09:55.578Z",
+  "lastSuccessfulCheckAt": "2026-12-11T21:10:45.165Z",
   "lastChangedAt": "2026-12-10T20:00:02.244Z",
   "collections": [
     "spherex_dr1",
@@ -18,10 +18,10 @@
   ],
   "totalObservations": 4162,
   "changes": {
-    "added": 116,
+    "added": 0,
     "revised": 0,
     "removed": 0,
-    "unchanged": 4046
+    "unchanged": 4162
   },
   "targets": [
     {
@@ -33,7 +33,7 @@
       "hash": "10622ed9cd9c08625b974c25337c93d06eec1da831de845cef0c2ca6e44f0fa6",
       "count": 363,
       "productCount": 363,
-      "checkedAt": "2026-12-10T19:58:54.632Z",
+      "checkedAt": "2026-12-11T21:10:15.951Z",
       "changes": {
         "added": 0,
         "revised": 0,
@@ -50,12 +50,12 @@
       "hash": "df890b5b0af38d22e697951f4a9f27e1f66c7891d31a156b94ac928fe0e4c85c",
       "count": 517,
       "productCount": 517,
-      "checkedAt": "2026-12-10T19:59:28.132Z",
+      "checkedAt": "2026-12-11T21:10:24.568Z",
       "changes": {
-        "added": 10,
+        "added": 0,
         "revised": 0,
         "removed": 0,
-        "unchanged": 507
+        "unchanged": 517
       }
     },
     {
@@ -67,7 +67,7 @@
       "hash": "43c535b79a8fa262a1f0be1e81e02eb419eb199af9f60d3c997c4ee459997194",
       "count": 258,
       "productCount": 258,
-      "checkedAt": "2026-12-10T19:59:42.296Z",
+      "checkedAt": "2026-12-11T21:10:29.661Z",
       "changes": {
         "added": 0,
         "revised": 0,
@@ -84,7 +84,7 @@
       "hash": "2ad977eaebb81aa59282e9ba210db340fcfb580046f81fb1940f20035ea51cbb",
       "count": 335,
       "productCount": 335,
-      "checkedAt": "2026-12-10T19:59:46.778Z",
+      "checkedAt": "2026-12-11T21:10:31.396Z",
       "changes": {
         "added": 0,
         "revised": 0,
@@ -101,21 +101,21 @@
       "hash": "36bea83fb540c8834759a997c4d12155d9b5f15900ec6ae4e8b00aa8fa5f1560",
       "count": 2689,
       "productCount": 2689,
-      "checkedAt": "2026-12-10T20:00:02.244Z",
+      "checkedAt": "2026-12-11T21:10:45.165Z",
       "changes": {
-        "added": 106,
+        "added": 0,
         "revised": 0,
         "removed": 0,
-        "unchanged": 2583
+        "unchanged": 2689
       }
     }
   ],
   "previousSnapshots": [
     "snapshots/barnard-10622ed9cd9c08625b974c25337c93d06eec1da831de845cef0c2ca6e44f0fa6.json",
-    "snapshots/epsilon-5d337b1c27bc7930180180af86aee48a1d9b4860928c2efe5f82da9006e4c06f.json",
+    "snapshots/epsilon-df890b5b0af38d22e697951f4a9f27e1f66c7891d31a156b94ac928fe0e4c85c.json",
     "snapshots/wise-43c535b79a8fa262a1f0be1e81e02eb419eb199af9f60d3c997c4ee459997194.json",
     "snapshots/aurigae-2ad977eaebb81aa59282e9ba210db340fcfb580046f81fb1940f20035ea51cbb.json",
-    "snapshots/draconis-abc613036fb3e6095ee6baf037b95deda835634482883ea060420bb49a0f584d.json"
+    "snapshots/draconis-36bea83fb540c8834759a997c4d12155d9b5f15900ec6ae4e8b00aa8fa5f1560.json"
   ],
   "error": null
 }
